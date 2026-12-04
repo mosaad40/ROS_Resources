@@ -40,6 +40,7 @@ Welcome to the ROS Resources repository! 🚀 Here, you'll find a collection of 
 | [Instructables](https://www.instructables.com/)| HARDWARE - Datasheet - Wiring - R&D |
 | [ROS Official](https://answers.ros.org/questions/)|Q&A ROS|
 | [The Robotics Back-End](https://roboticsbackend.com/)   | ROS - PI - Arduino |
+| [BotsTest](https://botstest.com/) | [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) - nodes, launch configuration, and testing |
 ---
 ### Books & References >> [Drive  Link!](https://drive.google.com/drive/folders/1IPACJHwPNQWp1Ib9TaKTMObuc1HYUFyQ?usp=sharing)
 ---
